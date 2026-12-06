@@ -30,7 +30,8 @@ Here in addition:
 - For each unit of work: branch off `main` with a short kebab-case name, commit,
   push with `-u`, and open the PR with `gh pr create`.
 - Keep PRs scoped to one milestone / concern (see `PLAN.md` milestones).
-- Merging stays with the user unless they explicitly ask.
+- Merging stays with the user: this repository is on git-policy's allowlist, so the merge rule
+  above never lets an agent merge here, whatever the user asks.
 - Commit messages end with a `Co-Authored-By` trailer naming the agent and model
   (e.g. `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>`); PR bodies end
   with the agent's attribution line (e.g.
